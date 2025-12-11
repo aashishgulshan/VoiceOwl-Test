@@ -1,0 +1,70 @@
+# -----------------------------
+# Node + Vite + TypeScript Project
+# -----------------------------
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# -----------------------------
+# Backend (Node.js + TypeScript)
+# -----------------------------
+server/node_modules
+server/dist
+server/build
+server/coverage
+
+# PM2 Logs
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# TypeScript cache
+server/tsconfig.tsbuildinfo
+
+# -----------------------------
+# Frontend (React 19 + Vite)
+# -----------------------------
+client/node_modules
+client/dist
+client/.vite
+client/.vite_cache
+client/coverage
+
+# React build output
+build/
+*.cache
+
+# Vite cache
+.vite
+.vite-cache
+
+# -----------------------------
+# IDE / Editor files
+# -----------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
